@@ -1,0 +1,492 @@
+[
+    {
+        "TC_ID": "Pos_Fun_0001",
+        "Test_Case_Name": "Convert a short daily greeting phrase",
+        "Input_Length_Type": "S",
+        "Input": "Vanakkam",
+        "Expected_Output": "வணக்கம்",
+        "Description": "Verifies that a common greeting is correctly transliterated.",
+        "Covered_By_Test": {
+            "Domain": "Greeting / request / response",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0002",
+        "Test_Case_Name": "Convert a simple sentence",
+        "Input_Length_Type": "M",
+        "Input": "Naan nalla irukken",
+        "Expected_Output": "நான் நல்ல இருக்கேன்",
+        "Description": "Verifies basic sentence structure conversion.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Simple sentence",
+            "Length": "M",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0003",
+        "Test_Case_Name": "Convert a compound sentence",
+        "Input_Length_Type": "M",
+        "Input": "Naan vandhen aanaal avan varavillai",
+        "Expected_Output": "நான் வந்தேன் ஆனால் அவன் வரவில்லை",
+        "Description": "Verifies conversion of two ideas joined by a conjunction.",
+        "Covered_By_Test": {
+            "Domain": "Word combination / phrase pattern",
+            "Grammar": "Compound sentence",
+            "Length": "M",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0004",
+        "Test_Case_Name": "Convert a complex sentence",
+        "Input_Length_Type": "M",
+        "Input": "Mazhai peidhyal naan vara maaten",
+        "Expected_Output": "மழை பெய்தால் நான் வர மாட்டேன்",
+        "Description": "Verifies conversion of conditional sentences.",
+        "Covered_By_Test": {
+            "Domain": "Start of sentence / Conditional",
+            "Grammar": "Complex sentence",
+            "Length": "M",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0005",
+        "Test_Case_Name": "Convert an interrogative sentence",
+        "Input_Length_Type": "S",
+        "Input": "Neenga eppadi irukeenga?",
+        "Expected_Output": "நீங்க எப்படி இருக்கீங்க?",
+        "Description": "Verifies question formation.",
+        "Covered_By_Test": {
+            "Domain": "Greeting / request / response",
+            "Grammar": "Interrogative (question)",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0006",
+        "Test_Case_Name": "Convert an imperative command",
+        "Input_Length_Type": "S",
+        "Input": "Inga vaa",
+        "Expected_Output": "இங்க வா",
+        "Description": "Verifies command/order conversion.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Imperative (command)",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0007",
+        "Test_Case_Name": "Convert a positive sentence",
+        "Input_Length_Type": "S",
+        "Input": "Idhu unmai",
+        "Expected_Output": "இது உண்மை",
+        "Description": "Verifies positive assertion.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0008",
+        "Test_Case_Name": "Convert a negative sentence",
+        "Input_Length_Type": "S",
+        "Input": "Enaku theriyadhu",
+        "Expected_Output": "எனக்கு தெரியாது",
+        "Description": "Verifies negation.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Negation (negative form)",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0009",
+        "Test_Case_Name": "Convert a polite request",
+        "Input_Length_Type": "M",
+        "Input": "Dhayavu seidhu udhavunga",
+        "Expected_Output": "தயவு செய்து உதவுங்க",
+        "Description": "Verifies polite phrasing.",
+        "Covered_By_Test": {
+            "Domain": "Greeting / request / response",
+            "Grammar": "Imperative (command)",
+            "Length": "M",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0010",
+        "Test_Case_Name": "Convert an informal request",
+        "Input_Length_Type": "S",
+        "Input": "Udhavi sei",
+        "Expected_Output": "உதவி செய்",
+        "Description": "Verifies informal phrasing.",
+        "Covered_By_Test": {
+            "Domain": "Greeting / request / response",
+            "Grammar": "Imperative (command)",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0011",
+        "Test_Case_Name": "Daily language usage phrase",
+        "Input_Length_Type": "S",
+        "Input": "Saptiya?",
+        "Expected_Output": "சாப்டியா?",
+        "Description": "Verifies common casual expressions.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Interrogative (question)",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0012",
+        "Test_Case_Name": "Common Phrase Pattern",
+        "Input_Length_Type": "S",
+        "Input": "Kalai Vanakkam",
+        "Expected_Output": "காலை வணக்கம்",
+        "Description": "Verifies standard phrase patterns.",
+        "Covered_By_Test": {
+            "Domain": "Word combination / phrase pattern",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0013",
+        "Test_Case_Name": "Joined words without spaces",
+        "Input_Length_Type": "S",
+        "Input": "Appadipodu",
+        "Expected_Output": "அப்படிபோடு",
+        "Description": "Verifies handling of joined words.",
+        "Covered_By_Test": {
+            "Domain": "Formatting (spaces / line breaks / paragraph)",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0014",
+        "Test_Case_Name": "Repeated word expressions",
+        "Input_Length_Type": "S",
+        "Input": "Mella mella",
+        "Expected_Output": "மெல்ல மெல்ல",
+        "Description": "Verifies repeated words for emphasis.",
+        "Covered_By_Test": {
+            "Domain": "Word combination / phrase pattern",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0015",
+        "Test_Case_Name": "Past tense sentence",
+        "Input_Length_Type": "M",
+        "Input": "Naan netru vandhen",
+        "Expected_Output": "நான் நேற்று வந்தேன்",
+        "Description": "Verifies past tense conjugation.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Past tense",
+            "Length": "M",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0016",
+        "Test_Case_Name": "Future tense sentence",
+        "Input_Length_Type": "M",
+        "Input": "Naan naalai varuven",
+        "Expected_Output": "நான் நாளை வருவேன்",
+        "Description": "Verifies future tense conjugation.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Future tense",
+            "Length": "M",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0017",
+        "Test_Case_Name": "Mixed English Technical Term",
+        "Input_Length_Type": "M",
+        "Input": "Enaku WiFi venum",
+        "Expected_Output": "எனக்கு WiFi வேணும்",
+        "Description": "Verifies that known technical terms are preserved or transliterated appropriately (Note: Application behavior may vary, expecting preserved English or transliteration). Validation will check for valid Tamil or retained English.",
+        "Covered_By_Test": {
+            "Domain": "Mixed Singlish + English",
+            "Grammar": "Simple sentence",
+            "Length": "M",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0018",
+        "Test_Case_Name": "Location name preservation/transliteration",
+        "Input_Length_Type": "S",
+        "Input": "Naan Chennai poren",
+        "Expected_Output": "நான் சென்னை போறேன்",
+        "Description": "Verifies handling of common proper nouns.",
+        "Covered_By_Test": {
+            "Domain": "Names / places / common English words",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0019",
+        "Test_Case_Name": "Abbreviation handling",
+        "Input_Length_Type": "S",
+        "Input": "Naan oru VIP",
+        "Expected_Output": "நான் ஒரு VIP",
+        "Description": "Verifies handling of abbreviations (expecting retention or logical transliteration).",
+        "Covered_By_Test": {
+            "Domain": "Mixed Singlish + English",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0020",
+        "Test_Case_Name": "Punctuation handling",
+        "Input_Length_Type": "S",
+        "Input": "Aiyo! Enna aachu?",
+        "Expected_Output": "ஐயோ! என்ன ஆச்சு?",
+        "Description": "Verifies punctuation is preserved.",
+        "Covered_By_Test": {
+            "Domain": "Punctuation / numbers",
+            "Grammar": "Interrogative (question)",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0021",
+        "Test_Case_Name": "Currency and numbers",
+        "Input_Length_Type": "S",
+        "Input": "100 roopai",
+        "Expected_Output": "100 ரூபாய்",
+        "Description": "Verifies numeric and currency formatting.",
+        "Covered_By_Test": {
+            "Domain": "Punctuation / numbers",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0022",
+        "Test_Case_Name": "Multi-line input",
+        "Input_Length_Type": "M",
+        "Input": "Mudal vari\nIrandam vari",
+        "Expected_Output": "முதல் வரி\nஇரண்டாம் வரி",
+        "Description": "Verifies processing across line breaks.",
+        "Covered_By_Test": {
+            "Domain": "Formatting (spaces / line breaks / paragraph)",
+            "Grammar": "Simple sentence",
+            "Length": "M",
+            "Quality": "Formatting preservation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0023",
+        "Test_Case_Name": "Long paragraph input",
+        "Input_Length_Type": "L",
+        "Input": "Indha naal romba nalla naal. Vaanam neela nirathil ulladhu. Paravaigal parakinrana. Naan veliye poga virumbugiren. Kaatru  veesukiradhu. Ellam nallapadi nadakkum endru nambugiren.",
+        "Expected_Output": "இந்த நாள் ரொம்ப நல்ல நாள். வானம் நீல நிறத்தில் உள்ளது. பறவைகள் பறக்கின்றன. நான் வெளியே போக விரும்புகிறேன். காற்று  வீசுகிறது. எல்லாம் நல்லபடி நடக்கும் என்று நம்புகிறேன்.",
+        "Description": "Verifies stability and accuracy with long text.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Compound sentence",
+            "Length": "L",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_Fun_0024",
+        "Test_Case_Name": "Slang / Colloquialism",
+        "Input_Length_Type": "S",
+        "Input": "Machan vaa",
+        "Expected_Output": "மச்சான் வா",
+        "Description": "Verifies conversion of slang terms.",
+        "Covered_By_Test": {
+            "Domain": "Slang / informal language",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Accuracy validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0001",
+        "Test_Case_Name": "Short Chat text conversions",
+        "Input_Length_Type": "S",
+        "Input": "thx",
+        "Expected_Output": "thx",
+        "Description": "Verifies that unrecognizable short forms are not falsely converted.",
+        "Covered_By_Test": {
+            "Domain": "Slang / informal language",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0002",
+        "Test_Case_Name": "Mixed alphanumeric without space",
+        "Input_Length_Type": "S",
+        "Input": "Tamil123",
+        "Expected_Output": "Tamil123",
+        "Description": "Verifies behavior when numbers are attached to letters.",
+        "Covered_By_Test": {
+            "Domain": "Mixed Singlish + English",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0003",
+        "Test_Case_Name": "URL input handling",
+        "Input_Length_Type": "M",
+        "Input": "www.google.com",
+        "Expected_Output": "www.google.com",
+        "Description": "Verifies that URLs are preserved.",
+        "Covered_By_Test": {
+            "Domain": "Names / places / common English words",
+            "Grammar": "Simple sentence",
+            "Length": "M",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0004",
+        "Test_Case_Name": "Email address handling",
+        "Input_Length_Type": "M",
+        "Input": "test@gmail.com",
+        "Expected_Output": "test@gmail.com",
+        "Description": "Verifies that Emails are preserved.",
+        "Covered_By_Test": {
+            "Domain": "Names / places / common English words",
+            "Grammar": "Simple sentence",
+            "Length": "M",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0005",
+        "Test_Case_Name": "Complex formatting symbols",
+        "Input_Length_Type": "S",
+        "Input": "***Bold***",
+        "Expected_Output": "***Bold***",
+        "Description": "Verifies handling of formatting characters.",
+        "Covered_By_Test": {
+            "Domain": "Formatting (spaces / line breaks / paragraph)",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0006",
+        "Test_Case_Name": "Ambiguous phonetic input",
+        "Input_Length_Type": "S",
+        "Input": "zh",
+        "Expected_Output": "ழ்",
+        "Description": "Verifies specific phonetic handling (zh is often special). Checking for reasonable failure or success.",
+        "Covered_By_Test": {
+            "Domain": "Typographical error handling",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0007",
+        "Test_Case_Name": "Very long word without spaces",
+        "Input_Length_Type": "M",
+        "Input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "Expected_Output": "அஅஅ...",
+        "Description": "Stress testing non-stop input.",
+        "Covered_By_Test": {
+            "Domain": "Typographical error handling",
+            "Grammar": "Simple sentence",
+            "Length": "M",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0008",
+        "Test_Case_Name": "Code snippet injection",
+        "Input_Length_Type": "M",
+        "Input": "print('hello')",
+        "Expected_Output": "print('hello')",
+        "Description": "Verifies that code syntax is not mangled.",
+        "Covered_By_Test": {
+            "Domain": "Mixed Singlish + English",
+            "Grammar": "Simple sentence",
+            "Length": "M",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0009",
+        "Test_Case_Name": "Special character spam",
+        "Input_Length_Type": "S",
+        "Input": "@#$%",
+        "Expected_Output": "@#$%",
+        "Description": "Verifies system stability with symbols.",
+        "Covered_By_Test": {
+            "Domain": "Punctuation / numbers",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Neg_Fun_0010",
+        "Test_Case_Name": "Typo in common word",
+        "Input_Length_Type": "S",
+        "Input": "vanakkkam",
+        "Expected_Output": "வணக்க்கம்",
+        "Description": "Verifies exact transliteration of typos rather than autocorrection.",
+        "Covered_By_Test": {
+            "Domain": "Typographical error handling",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Robustness validation"
+        }
+    },
+    {
+        "TC_ID": "Pos_UI_0001",
+        "Test_Case_Name": "Real-time output update",
+        "Input_Length_Type": "S",
+        "Input": "Vanakkam",
+        "Expected_Output": "வணக்கம்",
+        "Description": "Verifies that the output field updates automatically as the user types.",
+        "Covered_By_Test": {
+            "Domain": "Daily language usage",
+            "Grammar": "Simple sentence",
+            "Length": "S",
+            "Quality": "Real-time output update behavior"
+        }
+    }
+]
